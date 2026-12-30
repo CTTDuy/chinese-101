@@ -1,6 +1,6 @@
 # Tiếng Trung 101
 
-**Mở trang: <https://cttduy.github.io/tieng-trung-101/>** · [English](#english)
+**Mở trang: <https://cttduy.github.io/chinese-101/>** · [English](#english)
 
 Ghi chú học tiếng Trung phổ thông (chữ giản thể) cho người Việt mới bắt đầu. Đây là ghi chú học cá nhân, không phải giáo trình chính thức, và có thể còn sai sót.
 
