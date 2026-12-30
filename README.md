@@ -1,6 +1,16 @@
 # Tiếng Trung 101
 
+**Mở trang: <https://cttduy.github.io/tieng-trung-101/>** · [English](#english)
+
 Ghi chú học tiếng Trung phổ thông (chữ giản thể) cho người Việt mới bắt đầu. Đây là ghi chú học cá nhân, không phải giáo trình chính thức, và có thể còn sai sót.
+
+![Đầu trang Tiếng Trung 101: tên trang, số từ và mẫu câu, mục lục và lộ trình tuần 1](docs/trang-chu.png)
+
+## English
+
+Study notes for Vietnamese speakers starting Mandarin, written in Vietnamese. One HTML file covers pronunciation, characters, the 150 HSK 1 words, 15 grammar patterns and 40 everyday sentences, with flashcards and a quiz. It works offline.
+
+A Python script, `kiem-du-lieu.py`, checks the data: missing fields, pinyin spelling, duplicates, and whether the counts shown on the page match. With `--tu-thu` it also breaks a copy on purpose to make sure the checks catch it. The words were compared with outside sources, listed below. No Chinese speaker has reviewed the example sentences yet.
 
 ## Có gì trong trang
 
@@ -58,4 +68,5 @@ Những chỗ chưa so được, hoặc phải tự chọn giữa nhiều cách 
 - `index.html`: trang, gồm cả CSS, JavaScript và dữ liệu.
 - `kiem-du-lieu.py`: bộ kiểm dữ liệu.
 - `CHUA-DOI-CHIEU.md`: danh sách chỗ chưa đối chiếu.
+- `docs/`: ảnh dùng trong README này.
 - `shots/`: ảnh chụp màn hình lúc kiểm, ở cỡ máy tính và điện thoại, sáng và tối.
